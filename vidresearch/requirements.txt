@@ -1,0 +1,5 @@
+flask
+yt-dlp
+# Optional: local speech-to-text fallback for videos without captions.
+# Uncomment (or pip install faster-whisper) to enable Whisper transcription.
+# faster-whisper

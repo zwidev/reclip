@@ -1,0 +1,13 @@
+services:
+  vidresearch:
+    build: .
+    image: vidresearch:latest
+    container_name: vidresearch
+    ports:
+      - "8898:8898"
+    volumes:
+      - vidresearch-downloads:/app/downloads
+    restart: unless-stopped
+
+volumes:
+  vidresearch-downloads:

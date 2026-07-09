@@ -2,6 +2,8 @@
 
 A self-hosted, open-source video and audio downloader with a clean web UI. Paste links from YouTube, TikTok, Instagram, Twitter/X, and 1000+ other sites — download as MP4 or MP3.
 
+> Looking for time clipping and transcripts? Check out **[VidResearch](vidresearch/)** — a sibling app in this repo that adds start/end time clipping and caption/Whisper transcription on top of the same architecture.
+
 ![Python](https://img.shields.io/badge/python-3.8+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
